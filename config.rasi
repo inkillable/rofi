@@ -1,0 +1,55 @@
+@theme "default"
+
+configuration {
+    font: "monospace 13";
+    show-icons: true;
+    display-drun: "Run";
+    display-window: "Window";
+}
+
+* {
+    background-color:       rgba(0,0,0,0.85);     /* semi-transparent black */
+    foreground-color:       #ffffff;
+    text-color:             #ffffff;
+    border-color:           #ffffff;
+    selected-normal-background: rgba(64,64,64,0.9);
+}
+
+window {
+    border:                 2px;
+    border-radius:          0px;
+    width:                  52%;
+    location:               center;
+    background-color:       rgba(0,0,0,0.85);     /* main transparency */
+}
+
+inputbar {
+    padding:                10px;
+    background-color:       rgba(0,0,0,0.85);
+}
+
+listview {
+    padding:                8px;
+    spacing:                2px;
+    background-color:       transparent;
+}
+
+element {
+    padding:                9px 12px;
+    background-color:       transparent;
+    text-color:             #ffffff;
+}
+
+element selected {
+    background-color:       rgba(80,80,80,0.9);   /* slightly transparent gray */
+    text-color:             #ffffff;
+}
+
+element-text {
+    text-color:             inherit;
+}
+
+element-icon {
+    size:                   18px;
+    padding:                0px 8px 0px 0px;
+}
